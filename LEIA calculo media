@@ -1,0 +1,23 @@
+programa
+{
+	
+	funcao inicio()
+	{
+		inteiro num1, num2, num3, num4, media 
+
+		num1 = 1
+		num2 = 2
+		num3 = 3
+		num4 = 3
+		media = (num1+num2+num3)/num4
+		leia(num1)
+		leia(num2)
+		leia(num3)
+		leia(num4)
+		leia(media)
+
+	
+		escreva("O resultado da media é:", media,"\n")
+		
+	}
+}
